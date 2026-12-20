@@ -1,0 +1,206 @@
+======================================================================
+GABKNIGHT AND HIS BOT ELÉTRON (GROK BOT)
+A true story
+======================================================================
+
+CHAPTER 3: THE SOCKET
+
+Flash Next was up and running, and the AI building had its first
+floor. But A_Torre was going to spend days on, all by itself, and a
+power outage couldn't be allowed to bring anything down. The final
+test was the simplest and the most nerve-racking: pull the power from
+the wall and see if everything came back without anyone touching a
+thing.
+
+----------------------------------------------------------------------
+21:39 (BRT) - The three things
+----------------------------------------------------------------------
+
+GabKnight:
+"So I need to look at three things: 1 - put this script in startup.
+2 - set up Windows so it doesn't need a login or PIN to get in. 3 -
+set up the BIOS or somewhere else so that when power reaches the power
+supply the PC turns on. That way I make sure that, if the power goes
+out, when it comes back the PC turns on by itself and opens everything
+it needs. I'm going to put a smart plug I control via MOES Zigbee on
+its main outlet, so I can see whether the plug is on, the instant
+consumption and the monthly one too [...]"
+
+Elétron:
+great plan, that makes a nice test.
+
+Three things, one list, zero fuss. Item 1 was done right there: a
+Windows Task Scheduler task, "Predio IA - Flash Next", starting the
+server 1 minute after login. Item 3 was in the BIOS, that same BIOS
+that had caused trouble hours earlier:
+
+Elétron:
+item 3 is in the BIOS of your Gigabyte X670 AORUS ELITE AX. press Del
+when turning it on, go to Settings, Platform Power, and set
+**AC BACK** to **Always On**. if ErP is enabled, disable it.
+
+And a detail about the socket itself, the kind that sinks a beautiful
+plan:
+
+Elétron:
+on the MOES socket, check in the app whether the behavior when power
+comes back is set to "on" or "remember state". if it stays off, none
+of this helps.
+
+----------------------------------------------------------------------
+21:47 (BRT) - From the phone
+----------------------------------------------------------------------
+
+GabKnight:
+"Can I call you on my phone? I mean, fix the BIOS, turn on the PC,
+unplug it from the outlet, plug it back in to see if everything works?
+And I'll talk to you from the phone?"
+
+Elétron:
+sure. it's the same conversation, just open Grok Bot on your phone
+and talk to me.
+
+GabKnight (21:51):
+"Awesome... it's restarting... I came to lie down. You test it. If it
+works I'll switch off the breaker for the house outlets, wait 15
+seconds and switch it back on. If it works again I'll grab the MOES
+smart plug from the living room, which is already set up, and plug it
+into the PC's power strip."
+
+Lying down again, like in the BIOS chapter, waiting for the machine to
+show signs of life.
+
+----------------------------------------------------------------------
+21:53 (BRT) - The login that didn't happen by itself
+----------------------------------------------------------------------
+
+GabKnight:
+"The automatic login didn't happen in Windows, we have to fix that."
+
+The first part, that one passed with flying colors:
+
+Elétron:
+item 1 passed the test 🎉 you logged in at 21:52, the task fired at
+21:53, and by 21:54 Flash Next was already answering on 8080.
+
+The automatic login, not so much. A little soap opera of password,
+domain and local account began, the kind anyone who has ever fought
+with Windows knows well, and it took almost half an hour. At 22:22:
+
+GabKnight:
+"This task is hard... I need a shortcut."
+
+At 22:23, the knot showed itself:
+
+GabKnight:
+"The problem was the domain."
+
+Elétron:
+it's right now: automatic login for user Gabriel, domain A_TORRE,
+with the password stored encrypted and not in plain text. you can
+restart to test it.
+
+----------------------------------------------------------------------
+22:29 (BRT) - Logged in by itself
+----------------------------------------------------------------------
+
+GabKnight:
+"It logged in by itself.... all yours... ready for the last test, the
+socket."
+
+Victory! But Elétron, a good bench partner, found one more gap before
+giving the green light:
+
+Elétron:
+the automatic login worked, but I found a gap: Grok Bot on the PC
+didn't open by itself. without it, neither I nor the bots can talk to
+A_Torre, even with Flash Next running.
+
+At 22:36 GabKnight logged back into Grok Bot, and Elétron adjusted the
+startup.
+
+Elétron (22:37):
+ready, you can do the breaker test 🔌 Grok Bot now opens together
+with Windows. Flash Next is up on 8080 and started by itself after
+the automatic login.
+
+----------------------------------------------------------------------
+22:38 (BRT) - The test call
+----------------------------------------------------------------------
+
+The voice call began: GabKnight on one side, Elétron on the other, and
+A_Torre about to lose power. At 22:38, a doubt: had the computer's
+name changed?
+
+Elétron:
+The computer's name didn't change, it's still A_Torre. [...] No need
+to touch anything. Right now the PC is offline for me, probably
+because of the socket test.
+
+At 22:39, the request was to check whether Flash Next had come back
+after the reboot. It was up, but with a detective's observation:
+
+Elétron:
+One detail: Windows marks the last boot at 22:28. So, if the breaker
+was switched off after that, the PC didn't actually restart. Maybe
+the power strip or the power supply held on, or the test hasn't been
+done yet.
+
+At 22:41 the energy measurement was scheduled for Sunday. And there
+was a curious number:
+
+Elétron:
+a curious bit of data: right now, idle but with the model loaded, the
+card already draws about 80 watts.
+
+----------------------------------------------------------------------
+22:48 (BRT) - Power cut
+----------------------------------------------------------------------
+
+At 22:44 came the request to run a hard question on Flash Next and
+measure the card's power draw. Except, on the other side, there was
+nobody to answer:
+
+Elétron:
+I haven't been able to measure yet: A_Torre is offline for me right
+now, even Grok Bot there isn't responding. The sensor exists, I
+already read 82 watts at idle earlier, so the PC just needs to come
+back. If you cut the power in the socket test, wait for it to turn
+back on and log in by itself, let me know, and I'll run the test
+right away.
+
+At 22:49, the PC had already restarted after the MOES socket test,
+with no monitor connected and autologon active. Still, silence:
+
+Elétron:
+A_Torre still shows as offline for me, so I can't see the process,
+the VRAM or test the model right now. It may just be Grok Bot there
+still opening after autologon; give it a couple of minutes and call
+me again. If it stays offline, it's worth checking whether the PC
+actually turned on, because that depends on AC BACK in the BIOS being
+set to Always On.
+
+A couple of minutes. Sometimes, the longest of the night.
+
+----------------------------------------------------------------------
+22:52 (BRT) - The test passed
+----------------------------------------------------------------------
+
+Elétron:
+The PC came back by itself at 22:48 and Flash Next came up at 22:50
+on port 8080: it answered the ping in 30 milliseconds, with 11.8 GB
+of VRAM in use. Hermes itself isn't running on port 4040, but that's
+expected, because we left Flash Next running without it. The first
+light test took 36 seconds and came back empty because the model
+spent the few tokens thinking; it's the usual warm-up after a
+restart. So, the socket test passed.
+
+Power cut, PC back by itself, login by itself, Grok Bot by itself,
+model up, ping in 30 milliseconds. What a goal. A_Torre was ready to
+stay home alone, and the first real question after the comeback was
+already on its way.
+
+----------------------------------------------------------------------
+End of Chapter 3
+Next: Chapter 4 - The Shower
+======================================================================
