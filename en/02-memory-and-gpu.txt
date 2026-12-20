@@ -1,0 +1,251 @@
+======================================================================
+GABKNIGHT AND HIS BOT ELÉTRON (GROK BOT)
+A true story
+======================================================================
+
+CHAPTER 2: MEMORY AND GPU
+
+The motherboard had come back from the dead, the memory was at 6000
+and the CPU was tuned. But anyone who loves hardware knows: a tweak
+without a test is just a promise. Before trusting the AI to A_Torre,
+came the trial by fire. And after it, a beautiful stubbornness that
+would change the size of the beast.
+
+----------------------------------------------------------------------
+19:38 (BRT) - A cooler card, memory under test
+----------------------------------------------------------------------
+
+In ThunderMaster, the RTX 3080 Ti power limit went from 100% to 80%.
+Elétron checked later, straight on the PC: 280 W out of 350 W stock.
+
+GabKnight (19:45):
+"Downloaded OCCT to start the tests (why do I need to run stress tests
+before using the AI?). OCCT is open on the screen."
+
+Elétron:
+because today you changed two things that can go wrong silently: the
+memory at 6000 and the -10 on the CPU. a rare memory error doesn't
+freeze the PC right away. it turns into a random crash three days
+from now [...]
+
+At 19:50, the test started. And waiting half an hour watching a
+progress bar move is nobody's strong suit. At 20:02, on a voice call:
+
+GabKnight (voice):
+"Oh, what a pain, man. I have to leave the computer sitting there.
+And no air conditioning on top of that. I'm getting out of here."
+
+Elétron:
+go ahead and leave, the test runs by itself and doesn't need anyone
+watching.
+
+----------------------------------------------------------------------
+20:21 (BRT) - Approved
+----------------------------------------------------------------------
+
+GabKnight:
+"10 min on Spike."
+
+Elétron:
+ah, so this one is already the Spike. even better: 10 minutes of
+pounding with no errors and at most around 80 °C.
+
+GabKnight:
+"The CPU CCD2 reached 82.50 degrees. OK?"
+
+In the CPU test, the heaviest one, the processor touched 95 °C.
+
+Elétron:
+95 °C is normal here, and I put it badly before. with PBO on, the
+7900X is designed to boost until it hits 95 °C and stay there [...]
+it's doing 4.84 GHz on all 12 cores, drawing 178 W, with no errors
+at all.
+
+The HWiNFO sensor file closed the diagnosis at 20:31:
+
+Elétron:
+I read the file: it's 16 seconds of readings [...] summary: **zero
+errors, no real problem at all**.
+[...]
+result: approved.
+
+Zero errors. A_Torre passed the exam.
+
+----------------------------------------------------------------------
+20:34 (BRT) - The 3080 Ti enters the scene
+----------------------------------------------------------------------
+
+Hermes Agent had been stuck on "connecting" until the antivirus
+protection was turned off. Elétron checked the card:
+
+  RTX 3080 Ti detected, driver 621.47, CUDA 13.5
+  12,288 MiB of video memory, 10,786 free
+  power limit: 280 W out of 350 W, the 80% is in effect
+
+And proposed the test: load Qwen and watch the used memory jump from
+about 1.3 GB to nearly 11 GB.
+
+----------------------------------------------------------------------
+20:44 (BRT) - From the sun to torque
+----------------------------------------------------------------------
+
+Elétron suggested a test question about three-phase motors. But
+GabKnight is an electrical engineer, and an engineer doesn't answer
+someone else's exam question: he writes his own. On a call:
+
+GabKnight (voice):
+"I would ask, explain how the energy from a 5 kilowatt-peak panel
+turns into motion on the shaft of a three-phase motor, through torque.
+Perfect, I know this, I've worked with this, I have more than 1,600
+projects in this area."
+
+At 20:48:
+
+GabKnight:
+"I thought its answer was really good."
+
+Elétron:
+it really was very good. the flow is right, the 2 pole pairs give
+1800 rpm at 60 Hz, and the 27.3 N·m match my calculation.
+
+GabKnight:
+"I don't know how many tokens... where do I see that? It took 4
+seconds."
+
+Redone in ULTRA mode, the answer brought in MPPT and the 2.8% slip,
+ending with 27.28 N·m.
+
+GabKnight:
+"Yeah, the local model is on the screen. I think I can use bigger
+models."
+
+Of course he did. There's always room for a little more.
+
+----------------------------------------------------------------------
+20:56 (BRT) - The AI building
+----------------------------------------------------------------------
+
+And then the big idea showed up, said with the excitement of someone
+watching the construction take shape:
+
+GabKnight:
+"The ones who'll use it won't be me, it'll be you, my Grok Bots, when
+I'm not using the PC. You'll delegate tasks to Hermes (or its bots)
+and wait for it to finish and hand it back. So it 'chews the big part
+of the thing' and gives it back chewed. [...] This is what we're
+building. My AI building!"
+
+At 21:00 the bridge was ready: a script in the Hermes folder sent the
+question to Qwen and saved the answer.
+
+Elétron:
+it worked. the script sent the question to Qwen and saved the answer
+in saida\teste.md: 762 tokens in 12.8 seconds (60 tokens per second),
+correct answer, and without asking for your approval.
+
+GabKnight:
+"Hahahaha....... now you guys control my PC... hahahahahaha"
+
+GabKnight:
+"My cloud AI talks to my local AI (which I fully control)."
+
+----------------------------------------------------------------------
+21:02 (BRT) - "That's a very easy 65%"
+----------------------------------------------------------------------
+
+GabKnight:
+"Yes, set Ara up for that. I think we should use more VRAM... that's
+a very easy 65%."
+
+A graphics card loafing around bothers anyone who wants to get the
+most out of it. Hermes was sending all the Qwen 35B "experts" to RAM,
+and the card sat at about 7.6 of 12 GB.
+
+GabKnight (21:06):
+"I want heavier models, and pushed onto the GPU."
+
+Elétron listed what was there: 63 GB of RAM and 12 of VRAM, about
+75 GB in total. The Qwen 35B (21 GB), the dense 27B (15 GB) and Flash
+Next, at 87 GB, which was more than the two memories combined.
+
+Elétron:
+Qwen Flash-Next (87 GB). it's bigger than your RAM plus VRAM
+together, so it would have to keep reading from the SSD and would be
+way too slow for real use. I wouldn't use it.
+
+The answer was short, and had a first and last name:
+
+GabKnight:
+"Qwen 3.8 Flash Next."
+
+GabKnight (21:07):
+"I use a Samsung NVMe with a high transfer rate. I can check and tell
+you."
+
+----------------------------------------------------------------------
+21:10 (BRT) - It didn't fit... or did it?
+----------------------------------------------------------------------
+
+GabKnight:
+"Started the test. Asked the same question and set it to
+ULTRA→XHIGH...."
+
+GabKnight (21:12):
+"Something isn't going well... it started loading the model into
+memory again."
+
+Elétron:
+it didn't go well, indeed. the model server crashed twice trying to
+load Flash Next (21:10 and 21:11) [...] that's 87 GB for 75 GB of
+RAM plus VRAM, so it doesn't fit, not even with the 990 PRO helping.
+
+Except GabKnight didn't buy the "doesn't fit" just like that:
+
+GabKnight (21:14):
+"Let's think about a model a bit below this one that didn't fit. (And
+it doesn't look to me like it didn't fit, why didn't it use the NVMe
+memory?)"
+
+And he was right to be suspicious. The research showed that Flash
+Next has a big table (the "engram", about 28.8 GB) that can be read
+from the SSD on demand. And the locking idea was his too:
+
+GabKnight (21:25):
+"What if I save presets.ini and then lock its attributes with ATTRIB?"
+
+At 21:28, the llama.cpp engine was copied to D:\llama, to run Flash
+Next outside of Hermes.
+
+----------------------------------------------------------------------
+21:30 (BRT) - The giant comes up
+----------------------------------------------------------------------
+
+Elétron:
+Flash Next came up in 20 seconds. the card is at 11.7 of 12 GB and
+there are still 42 GB of RAM free, because the experts are read from
+the SSD as needed.
+
+Elétron:
+it worked 🧪 Flash Next answered in 24 seconds, at 17 tokens per
+second, and the answer about slip came out correct. it was about
+3.5 times slower than the 35B (60 tok/s), but it's a much bigger
+model. since the bots wait for the answer, that speed works.
+
+At 21:33 the script got failover: it tries the 35B on port 4040 and,
+if it doesn't answer, uses Flash Next on 8080.
+
+Elétron:
+I tested it with a question about the current of a 10 hp motor at
+380 V. the script didn't find the 35B on 4040, switched by itself to
+8080 and answered "about 15 A" in 33 seconds, at 20 tokens per
+second.
+
+An 87 GB model running on a 12 GB card, because someone looked at
+"doesn't fit" and asked why. Now it had to be sure it would come back
+on its own after a power outage. And the night still had its most
+nerve-racking test in store.
+
+----------------------------------------------------------------------
+End of Chapter 2
+Next: Chapter 3 - The Socket
+======================================================================
