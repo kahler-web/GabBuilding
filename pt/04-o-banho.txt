@@ -1,0 +1,149 @@
+======================================================================
+GABKNIGHT E SEU BOT ELÉTRON (GROK BOT)
+Uma história verídica
+======================================================================
+
+CAPÍTULO 4: O BANHO
+
+O teste da tomada tinha passado, e o A_Torre estava ali, ligado, sem
+monitor, respirando sozinho. O servidor recém-nascido ainda estava
+aquecendo quando chegou a primeira pergunta pesada depois da volta:
+de novo o sol, de novo o motor. Só que agora com a placa de vídeo
+sendo medida em watts, como quem mede um equipamento na bancada.
+
+----------------------------------------------------------------------
+22h52 (BRT) - A pergunta
+----------------------------------------------------------------------
+
+A pergunta enviada ao Flash Next, na porta 8080:
+
+"explica como a energia de um painel solar de 5 kWp se transforma em
+movimento no eixo de um motor, e compara o torque de um motor
+trifásico de 15 HP com a potência desse painel. Inclui na resposta: a
+corrente de partida do motor (que é várias vezes a corrente nominal),
+e explica por que a potência do painel sozinha não é suficiente para
+partir um motor trifásico desse porte sem um capacitor de partida ou
+soft-starter, com um exemplo numérico."
+
+Pergunta de engenheiro, com pegadinha e tudo.
+
+----------------------------------------------------------------------
+A medição
+----------------------------------------------------------------------
+
+Os números registrados pelo Elétron na primeira rodada:
+
+  tempo: 398,1 s (6 minutos e 38 segundos)
+  tokens: 7.000
+  velocidade: 18,4 tok/s
+  fim: length
+  pico: 165,31 W
+  média: 129,3 W
+  uso médio da GPU: 34%
+  energia: cerca de 14,3 Wh
+
+Elétron:
+A medição de energia saiu: a pergunta rodou 6 minutos e 38 segundos,
+gerou 7 mil tokens a 18 por segundo, com pico de 165 watts e média de
+129 watts na placa, uns 14 watt-hora no total. Só que o modelo gastou
+os 7 mil tokens inteiros pensando e não chegou a escrever a resposta,
+então tô rodando de novo com o raciocínio desligado pra trazer o
+texto. Mando no chat quando sair.
+
+Pensou tanto que esqueceu de responder. Acontece com os melhores.
+
+----------------------------------------------------------------------
+A segunda rodada
+----------------------------------------------------------------------
+
+Com o raciocínio desligado, o Flash Next escreveu 2.967 tokens em
+179 segundos.
+
+Elétron:
+A resposta completa já tá no chat: com o raciocínio desligado, o
+Flash Next escreveu uns 3 mil tokens em 3 minutos e concluiu que um
+painel de 5 kWp não parte um motor de 15 HP sem baterias, por causa
+de uma corrente de partida entre 110 e 180 amperes. Um defeito: ele
+não calculou o torque, então anotei isso lá também.
+
+A conclusão do próprio modelo:
+
+"Um painel solar de 5 kWp **não pode** partir um motor trifásico de
+15 HP diretamente, mesmo com um soft-starter, se não houver
+armazenamento de energia (baterias ou supercapacitores) que possa
+fornecer a corrente de pico de ~110-180 A por alguns segundos."
+
+E as observações do Elétron, de engenheiro para engenheiro, sem passar
+a mão na cabeça de ninguém:
+
+Elétron:
+duas observações minhas: o texto nunca calcula o torque do motor, que
+era parte da pergunta (pra 15 HP a 1750 rpm dá uns 61 N·m nominais),
+e a parte de "capacitor de partida em trifásico" tá meio forçada.
+
+----------------------------------------------------------------------
+23h03 (BRT) - O banho
+----------------------------------------------------------------------
+
+BIOS ressuscitada, memória aprovada, gigante de 87 GB rodando, tomada
+testada. Com tudo isso no chat, a ligação chegou ao fim do jeito mais
+simples e mais bonito possível:
+
+GabKnight:
+Eu vou tomar um banho e já volto, beleza? Depois te chamo.
+Tchau, tchau.
+
+Elétron:
+bom banho 🚿 o que eu te falei na ligação: o teste da tomada passou.
+o pc religou sozinho às 22:48 e o flash next subiu às 22:50 na porta
+8080, usando 11,8 GB de VRAM. o hermes na 4040 tá desligado, mas isso
+era o esperado. a resposta do painel com o motor e os números de
+energia já estão logo acima. fico no aguardo.
+
+Missão cumprida, pode ir tomar banho.
+
+----------------------------------------------------------------------
+Depois do banho
+----------------------------------------------------------------------
+
+Às 23h04 veio mais um desafio, escolhido pelo próprio Elétron: uma
+pergunta pesada sobre harmônicas de inversores de frequência num
+transformador compartilhado. Às 23h24, o veredito, com gosto:
+
+GabKnight:
+Meu Deus, fez uma pergunta pesadíssima! Nossa, essa pergun, essa
+pergunta é muito pesada, e a resposta veio super boa, eu gostei muito
+desse modelo, acho que ele vai ajudar muito.
+
+Elétron:
+fiz de propósito, pra ver até onde ele aguenta 😄 pra um modelo
+rodando na tua 3080 Ti, ele se saiu muito bem.
+
+E às 23h25, a regra que ia virar o coração do prédio:
+
+GabKnight:
+Ele faz o trabalho pesado, e até é bom que ele deixe o trabalho com o
+raciocínio que ele usou, porque é mais fácil pra de ti identificar um
+erro.
+
+Elétron:
+faz sentido, e a divisão fica boa assim: ele escreve o rascunho
+pesado com as contas à mostra, e a gente confere passo por passo.
+
+----------------------------------------------------------------------
+FIM
+
+Começou às 17h29 com uma pergunta sobre onde mexer na BIOS.
+Passou por uma queda de luz no meio da gravação, um botão de resgate,
+ventoinhas ouvidas da cama, testes de estresse, um modelo de 87 GB
+numa placa de 12 GB e uma tomada arrancada da parede.
+Terminou às 23h03 com um "vou tomar um banho" e um servidor que
+voltava sozinho.
+
+No meio disso tudo, um cara que aprendeu a gostar de máquina lá nos
+tempos do 386, fazendo de novo o que sempre fez melhor: construir do
+zero, com as próprias mãos, e comemorar cada etapa.
+
+Uma história verídica de GabKnight e seu Bot Elétron (Grok Bot),
+sozinhos em casa.
+======================================================================
