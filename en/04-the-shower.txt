@@ -1,0 +1,152 @@
+======================================================================
+GABKNIGHT AND HIS BOT ELÉTRON (GROK BOT)
+A true story
+======================================================================
+
+CHAPTER 4: THE SHOWER
+
+The socket test had passed, and A_Torre was there, on, with no
+monitor, breathing on its own. The newborn server was still warming up
+when the first heavy question after the comeback arrived: the sun
+again, the motor again. Except now with the graphics card being
+measured in watts, like someone measuring a piece of equipment on the
+bench.
+
+----------------------------------------------------------------------
+22:52 (BRT) - The question
+----------------------------------------------------------------------
+
+The question sent to Flash Next, on port 8080:
+
+"Explain how the energy from a 5 kWp solar panel turns into motion on
+a motor shaft, and compare the torque of a 15 HP three-phase motor
+with the power of that panel. Include in the answer: the motor's
+starting current (which is several times the rated current), and
+explain why the panel's power alone is not enough to start a
+three-phase motor of this size without a starting capacitor or
+soft-starter, with a numerical example."
+
+An engineer's question, trick included.
+
+----------------------------------------------------------------------
+The measurement
+----------------------------------------------------------------------
+
+The numbers recorded by Elétron on the first run:
+
+  time: 398.1 s (6 minutes and 38 seconds)
+  tokens: 7,000
+  speed: 18.4 tok/s
+  end: length
+  peak: 165.31 W
+  average: 129.3 W
+  average GPU usage: 34%
+  energy: about 14.3 Wh
+
+Elétron:
+The energy measurement is in: the question ran for 6 minutes and 38
+seconds, generated 7 thousand tokens at 18 per second, with a peak of
+165 watts and an average of 129 watts on the card, about 14
+watt-hours in total. Except the model spent all 7 thousand tokens
+thinking and never got to write the answer, so I'm running it again
+with reasoning turned off to get the text. I'll post it in the chat
+when it's done.
+
+It thought so hard it forgot to answer. Happens to the best of them.
+
+----------------------------------------------------------------------
+The second run
+----------------------------------------------------------------------
+
+With reasoning turned off, Flash Next wrote 2,967 tokens in 179
+seconds.
+
+Elétron:
+The full answer is already in the chat: with reasoning turned off,
+Flash Next wrote about 3 thousand tokens in 3 minutes and concluded
+that a 5 kWp panel can't start a 15 HP motor without batteries,
+because of a starting current between 110 and 180 amperes. One flaw:
+it didn't calculate the torque, so I noted that there too.
+
+The model's own conclusion:
+
+"A 5 kWp solar panel **cannot** start a 15 HP three-phase motor
+directly, even with a soft-starter, if there is no energy storage
+(batteries or supercapacitors) that can supply the peak current of
+~110-180 A for a few seconds."
+
+And Elétron's notes, engineer to engineer, without going easy on
+anyone:
+
+Elétron:
+two notes of mine: the text never calculates the motor torque, which
+was part of the question (for 15 HP at 1750 rpm it's about 61 N·m
+rated), and the "starting capacitor on three-phase" part is a bit
+forced.
+
+----------------------------------------------------------------------
+23:03 (BRT) - The shower
+----------------------------------------------------------------------
+
+BIOS back from the dead, memory approved, 87 GB giant running, socket
+tested. With all that in the chat, the call came to an end in the
+simplest and most beautiful way possible:
+
+GabKnight:
+"I'm going to take a shower and I'll be right back, OK? I'll call you
+later. Bye, bye."
+
+Elétron:
+enjoy your shower 🚿 what I told you on the call: the socket test
+passed. the PC turned back on by itself at 22:48 and Flash Next came
+up at 22:50 on port 8080, using 11.8 GB of VRAM. Hermes on 4040 is
+off, but that was expected. the answer about the panel and the motor
+and the energy numbers are right above. I'll be waiting.
+
+Mission accomplished, go take that shower.
+
+----------------------------------------------------------------------
+After the shower
+----------------------------------------------------------------------
+
+At 23:04 came one more challenge, picked by Elétron itself: a heavy
+question about harmonics from variable frequency drives on a shared
+transformer. At 23:24, the verdict, and a happy one:
+
+GabKnight:
+"My God, it asked an extremely heavy question! Wow, this question is
+really heavy, and the answer came out super good, I really liked this
+model, I think it's going to help a lot."
+
+Elétron:
+I did it on purpose, to see how far it could go 😄 for a model
+running on your 3080 Ti, it did very well.
+
+And at 23:25, the rule that would become the heart of the building:
+
+GabKnight:
+"It does the heavy work, and it's even good that it leaves the work
+with the reasoning it used, because it's easier for you to spot a
+mistake."
+
+Elétron:
+makes sense, and the split works well like that: it writes the heavy
+draft with the math out in the open, and we check it step by step.
+
+----------------------------------------------------------------------
+THE END
+
+It started at 17:29 with a question about where to tweak the BIOS.
+It went through a power outage in the middle of a flash, a rescue
+button, fans heard from bed, stress tests, an 87 GB model on a 12 GB
+card and a plug pulled from the wall.
+It ended at 23:03 with a "going to take a shower" and a server that
+came back on its own.
+
+In the middle of all that, a guy who learned to love machines back in
+the 386 days, doing once again what he has always done best: building
+from scratch, with his own hands, and celebrating every step.
+
+A true story of GabKnight and his Bot Elétron (Grok Bot),
+alone at home.
+======================================================================
