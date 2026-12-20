@@ -1,0 +1,200 @@
+======================================================================
+GABKNIGHT E SEU BOT ELÉTRON (GROK BOT)
+Uma história verídica
+======================================================================
+
+CAPÍTULO 3: A TOMADA
+
+O Flash Next estava de pé, e o prédio de IA tinha ganhado seu primeiro
+andar. Mas o A_Torre ia passar dias ligado sozinho, e uma queda de luz
+não podia derrubar nada. A prova final era a mais simples e a mais
+nervosa: tirar a energia da parede e ver se tudo voltava sem ninguém
+encostar em nada.
+
+----------------------------------------------------------------------
+21h39 (BRT) - As três coisas
+----------------------------------------------------------------------
+
+GabKnight:
+entao eu preciso ver tres coisas: 1 - colocar esse script na
+inicializacao. 2 - configurar o windows pra nao precisar login ou PIN
+na entrada. 3 - configurar a bios ou outro lugar pra que quando a
+energia entre na fonte o PC ligue. Assim eu garanto que, caso falte
+luz, quando voltar o PC liga sozinho e abre tudo que precisa. Vou por
+na tomada geral dele uma tomada que eu controlo via MOES Zigbee,
+assim que posso ver se a tomada esta ligada, o consumo instantaneo e
+por mes também [...]
+
+Elétron:
+ótimo plano, dá um belo teste.
+
+Três coisas, uma lista, zero enrolação. O item 1 ficou pronto ali
+mesmo: uma tarefa no agendador do Windows, "Predio IA - Flash Next",
+subindo o servidor 1 minuto depois do login. O item 3 era na BIOS,
+aquela mesma BIOS que tinha dado trabalho horas antes:
+
+Elétron:
+o 3 é na BIOS da sua Gigabyte X670 AORUS ELITE AX. aperte Del ao
+ligar, vá em Settings, Platform Power, e coloque **AC BACK** em
+**Always On**. se ErP estiver ativado, desative.
+
+E um detalhe da própria tomada, daqueles que derrubam plano bonito:
+
+Elétron:
+na tomada MOES, confira no app se o comportamento ao voltar a energia
+está como "ligado" ou "lembrar estado". se ficar desligado, nada
+disso adianta.
+
+----------------------------------------------------------------------
+21h47 (BRT) - Pelo celular
+----------------------------------------------------------------------
+
+GabKnight:
+posso te chamar no celular? ou seja, arrumar bios, ligar o pc.
+deligar da tomada, religar a tomada ver se tudo da certo? e falo
+contigo pelo celular?
+
+Elétron:
+pode sim. é a mesma conversa, é só abrir o Grok Bot no celular e
+falar comigo.
+
+GabKnight (21h51):
+Show... ta reiniciando... eu vim deitar. Tu testa. Se der certo eu
+desligo o disjuntor das tomadas da casa, espero 15 segundos e religo.
+Se der certo de novo eu pego a tomada moes da sala que já está
+configurada e coloco na régua de tomadas do PC.
+
+Deitado de novo, como no capítulo da BIOS, esperando a máquina dar
+sinal de vida.
+
+----------------------------------------------------------------------
+21h53 (BRT) - O login que não veio sozinho
+----------------------------------------------------------------------
+
+GabKnight:
+o login automatico nao aconteceu no windows, temos que arrumar isso
+
+A primeira parte, essa passou com louvor:
+
+Elétron:
+o 1 passou no teste 🎉 você entrou às 21:52, a tarefa disparou às
+21:53 e às 21:54 o Flash Next já respondia na 8080.
+
+O login automático, não. Começou uma pequena novela de senha, domínio
+e conta local, daquelas que todo mundo que já brigou com o Windows
+conhece bem, e que tomou quase meia hora. Às 22h22:
+
+GabKnight:
+ta difícil essa tarefa... preciso de um atalho
+
+Às 22h23, o nó apareceu:
+
+GabKnight:
+o problema era o domain
+
+Elétron:
+agora está certo: login automático no usuário Gabriel, domain
+A_TORRE, com a senha guardada criptografada e não em texto. pode
+reiniciar para testar.
+
+----------------------------------------------------------------------
+22h29 (BRT) - Logou sozinho
+----------------------------------------------------------------------
+
+GabKnight:
+Logou sozinho.... todo teu... pronto pro último teste da tomada
+
+Vitória! Mas o Elétron, bom companheiro de bancada, achou mais um furo
+antes de soltar a largada:
+
+Elétron:
+o login automático funcionou, mas achei um furo: o Grok Bot do PC não
+abriu sozinho. sem ele, nem eu nem os bots conseguimos falar com o
+A_Torre, mesmo com o Flash Next rodando.
+
+Às 22h36 o GabKnight entrou de novo no Grok Bot, e o Elétron ajustou a
+inicialização.
+
+Elétron (22h37):
+pronto, pode fazer o teste do disjuntor 🔌 o Grok Bot agora abre
+junto com o windows. o Flash Next está no ar na 8080 e ligou sozinho
+depois do login automático.
+
+----------------------------------------------------------------------
+22h38 (BRT) - A ligação do teste
+----------------------------------------------------------------------
+
+Começou a ligação de voz: o GabKnight de um lado, o Elétron do outro,
+e o A_Torre prestes a ficar sem energia. Às 22h38, uma dúvida: o nome
+do computador teria mudado?
+
+Elétron:
+O nome do computador não mudou, continua A_Torre. [...] Não precisa
+mexer em nada. Agora o PC está fora do ar para mim, provavelmente por
+causa do teste da tomada.
+
+Às 22h39, o pedido era conferir se o Flash Next tinha voltado depois
+do reboot. Ele estava no ar, mas com uma observação de detetive:
+
+Elétron:
+Um detalhe: o Windows marca o último boot às 22:28. Então, se o
+disjuntor foi desligado depois disso, o PC não chegou a reiniciar.
+Pode ser que a régua ou a fonte tenham segurado, ou que o teste ainda
+não tenha sido feito.
+
+Às 22h41 ficou agendada a medição de energia para o domingo. E ficou
+um número curioso:
+
+Elétron:
+um dado curioso: agora, parado mas com o modelo carregado, a placa já
+puxa uns 80 watts.
+
+----------------------------------------------------------------------
+22h48 (BRT) - A energia cortada
+----------------------------------------------------------------------
+
+Às 22h44 veio o pedido de rodar uma pergunta difícil no Flash Next e
+medir o consumo da placa. Só que, do outro lado, não tinha ninguém
+pra responder:
+
+Elétron:
+Ainda não consegui medir: o A_Torre tá offline pra mim agora, nem o
+Grok Bot de lá responde. O sensor existe, já li 82 watts em repouso
+mais cedo, então é só o PC voltar. Se você cortou a energia no teste
+da tomada, espera ele religar e logar sozinho, me avisa, e eu rodo o
+teste na hora.
+
+Às 22h49, o PC já tinha reiniciado depois do teste da tomada MOES, sem
+monitor conectado e com o autologon ativo. Ainda assim, silêncio:
+
+Elétron:
+O A_Torre ainda aparece offline pra mim, então não consigo ver o
+processo, a VRAM nem testar o modelo agora. Pode ser só o Grok Bot de
+lá ainda abrindo depois do autologon; dá uns dois minutinhos e me
+chama de novo. Se continuar offline, vale conferir se o PC ligou
+mesmo, porque isso depende do AC BACK na BIOS estar em Always On.
+
+Dois minutinhos. Às vezes, os mais longos da noite.
+
+----------------------------------------------------------------------
+22h52 (BRT) - O teste passou
+----------------------------------------------------------------------
+
+Elétron:
+O PC voltou sozinho às 22:48 e o Flash Next subiu às 22:50 na porta
+8080: respondeu ao ping em 30 milissegundos, com 11,8 GB de VRAM
+ocupados. O Hermes em si não tá rodando na porta 4040, mas isso é o
+esperado, porque deixamos o Flash Next rodar sem ele. O primeiro
+teste leve levou 36 segundos e saiu vazio porque o modelo gastou os
+poucos tokens pensando; é o aquecimento de sempre depois de
+reiniciar. Ou seja, o teste da tomada passou.
+
+Energia cortada, PC de volta sozinho, login sozinho, Grok Bot sozinho,
+modelo no ar, ping em 30 milissegundos. Gol de placa. O A_Torre estava
+pronto pra ficar sozinho em casa, e a primeira pergunta de verdade
+depois da volta já estava a caminho.
+
+----------------------------------------------------------------------
+Fim do Capítulo 3
+Próximo: Capítulo 4 - O Banho
+======================================================================
