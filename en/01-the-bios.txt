@@ -1,0 +1,225 @@
+======================================================================
+GABKNIGHT AND HIS BOT ELÉTRON (GROK BOT)
+A true story
+======================================================================
+
+CHAPTER 1: THE BIOS
+
+Saturday, December 5, 2026. A quiet house, a guy who has been tinkering
+with computers since the 386 days, and a tower called A_Torre that
+didn't know yet it was about to become the heart of an AI building. On
+the other side of the conversation: Elétron, a Grok Bot, ready to dive
+into the BIOS with him.
+
+Anyone who has ever pressed DEL to enter setup knows it: there's a good
+kind of butterflies in there. And the goal for the afternoon was not a
+small one.
+
+----------------------------------------------------------------------
+17:29 (BRT) - The question
+----------------------------------------------------------------------
+
+GabKnight:
+"My motherboard is an AORUS X670 Elite AX. 65GB DDR5, AMD Ryzen 9
+7900X processor, 12 cores, 4.70GHz. Where exactly should I tweak the
+BIOS? Do I need any more overclocking or voltage changes? [...] The
+goal is to get the most out of this PC."
+
+Elétron:
+to run a local model, what pays off most on this PC is memory speed.
+CPU overclocking helps little, and there's no need to touch manual
+voltages.
+
+The recipe came in order: update the BIOS with Q-Flash, turn on the
+6000 memory profile, enable Re-Size BAR, and set PBO with Curve
+Optimizer at -10. And one question before anything else: 64 GB as 2
+sticks of 32, or 4 of 16?
+
+GabKnight:
+"64GB in two 32 sticks. [...] Where can I find the best BIOS for my
+board?"
+
+Elétron reminded him to check the board revision before downloading.
+And then came the first celebration of the night, the kind only
+hardware lovers understand:
+
+GabKnight:
+"Mine is REV 1.3... wooohoooo the best!"
+
+The latest BIOS on the page was FC4e, from 10/19/2026. Good to go.
+
+----------------------------------------------------------------------
+17:39 (BRT) - The 128 GB flash drive
+----------------------------------------------------------------------
+
+GabKnight:
+"My flash drive is 128GB, already plugged in. I can't format it as
+FAT32 on Windows 11. Does it have to be FAT32? Does a modern BIOS
+only recognize that format?"
+
+Elétron walked him through diskpart, with a warning worth respecting:
+double-check the disk number before "clean". Along the way came an
+"I messed up", the kind that makes your heart skip a beat. And right
+after, victory:
+
+GabKnight:
+"100% ready. Flash drive formatted, set up and with the file already
+on it. I ejected it from the command line (still plugged into USB),
+ready to restart the PC.... I AM THE MAN !!!!"
+
+Elétron:
+you sure are, the legend is back in action ⚡
+
+GabKnight:
+"And I love it !!!"
+
+And he really did. You could feel it.
+
+----------------------------------------------------------------------
+17:56 (BRT) - Flashing
+----------------------------------------------------------------------
+
+GabKnight:
+"The BIOS is flashing... and... when it's done, do I need to press
+F10 to get into the settings?"
+
+Elétron:
+no, to get in it's the Del key, tapping it several times right as it
+turns on. F10 is only at the end, to save and exit.
+
+GabKnight:
+"Better to let Windows load, then restart once more and press Del.
+That way I know the cycle is over and I didn't press anything before
+the end. It's at 53% (it's slow)."
+
+In a screenshot at 17:58, the flash was at 62%. The installed BIOS was
+FA1, from December 2023: quite a leap. Everything was going beautifully.
+
+----------------------------------------------------------------------
+18:02 (BRT) - The power goes out
+----------------------------------------------------------------------
+
+That's when the night decided to become a story.
+
+GabKnight:
+"OMG... the power went out... no way... this is impossible... it never
+happened before."
+
+Elétron:
+easy, this can be fixed, and your board happens to have exactly the
+rescue button for it.
+
+GabKnight:
+"Jesus... I've updated thousands of BIOSes in my life and it had to be
+this time that the power went out? What are the odds?"
+
+Elétron:
+yeah, Murphy's law must have picked the exact minute the flash was at
+62% 😅
+
+While the power was out, there was even time to look at the graphics
+card box: a Palit GamingPro RTX 3080 Ti. And to philosophize about
+lightning:
+
+GabKnight:
+"If the power went out today, it won't go out again.... haha at least
+not at night."
+
+Elétron:
+haha lightning doesn't strike the same place twice, especially not at
+night.
+
+----------------------------------------------------------------------
+18:35 (BRT) - Black screen, red LED
+----------------------------------------------------------------------
+
+GabKnight:
+"The power came back. I turned on the PC and got a black screen.
+Motherboard LED red. Do I wait 8 minutes?"
+
+A black screen and a red LED after an interrupted flash: the kind of
+scene that makes anyone break into a cold sweat. It didn't come back
+on its own. Time for Q-Flash Plus: flash drive renamed to
+gigabyte.bin, red USB port labeled BIOS. Except the button wasn't
+where Elétron expected.
+
+GabKnight (18:40):
+"These are the USBs. There's no button."
+
+At 18:48, a photo solved the mystery:
+
+GabKnight:
+"Found the Q-Flash button. It was on the rear panel. What do I do
+now?"
+
+Elétron:
+nice, I had the location wrong. it's that round button up at the top,
+labeled Q-FLASH PLUS.
+
+Even a bot admits when it's wrong. That's engineering too.
+
+----------------------------------------------------------------------
+18:50 (BRT) - The rescue
+----------------------------------------------------------------------
+
+GabKnight:
+"The LED turned red. I left everything alone and didn't touch
+anything."
+
+Elétron:
+that's a good sign: the Q-Flash Plus LED lit up, so it found the
+flash drive and started working.
+
+And then, the most human question of the whole night:
+
+GabKnight:
+"Is it supposed to blink? Can I wait here in bed listening to the fans?
+Or do I have to stand next to the PC?"
+
+Elétron:
+you can go to bed, you don't need to do anything until it's done.
+
+Lying down, in the dark, listening to the fans and hoping. Who hasn't?
+
+GabKnight (18:52):
+"The PC turned off."
+
+----------------------------------------------------------------------
+18:54 (BRT) - Back from the dead
+----------------------------------------------------------------------
+
+GabKnight:
+"Any progress?"
+
+Elétron:
+back from the dead! 🎉 BIOS FC4e, AGESA 1.3.0.1e, and the sticks are
+in the right slots, A2 and B2.
+
+With the XMP 1 profile turned on, the EXPO question came up:
+
+Elétron:
+because EXPO doesn't come from the board, it's stored on the memory
+stick itself.
+
+At 19:01, the proof on screen:
+
+Elétron:
+memory at 6004 MT/s, right on the XMP 🎉
+
+Then came PBO on Advanced, Curve Optimizer on All Cores, Negative, 10,
+and a calmer fan curve for the radiator fans. At 19:36, the summary
+from someone who had just brought a motherboard back to life:
+
+GabKnight:
+"OK, updated the BIOS, updated drivers, memory at 6000, and all the
+other instructions. Now what?"
+
+The power had gone out at the worst possible minute, and the board
+came back anyway, thanks to the rescue button. A_Torre was alive,
+tuned and eager. Now it had to prove that the memory and the graphics
+card could take the beating.
+
+----------------------------------------------------------------------
+End of Chapter 1
+Next: Chapter 2 - Memory and GPU
+======================================================================
